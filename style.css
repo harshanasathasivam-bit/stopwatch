@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    /* 🔥 Background Image */
+    background-image: url('https://img.freepik.com/premium-photo/mechanical-stopwatch-yellow-background_420001-2976.jpg?semt=ais_hybrid&w=740&q=80');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    /* Blur overlay */
+    backdrop-filter: blur(4px);
+}
+
+.container {
+    text-align: center;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #00eaff;
+}
+
+h1 {
+    color: #00eaff;
+    margin-bottom: 20px;
+}
+
+.timer {
+    font-size: 55px;
+    color: white;
+    margin: 20px 0;
+}
+
+.buttons button {
+    padding: 10px 25px;
+    margin: 10px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#start { background: #00cc44; color: white; }
+#stop { background: #ff3333; color: white; }
+#reset { background: #1e90ff; color: white; }
+
+.buttons button:hover {
+    transform: scale(1.05);
+}
